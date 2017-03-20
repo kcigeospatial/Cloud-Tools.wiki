@@ -12,7 +12,7 @@ Directions on using Powershell for Azure scripts to clone an existing VM. Also, 
 1. Recommended: [Windows PowerShell Integrated Scripting Environment (ISE)](https://msdn.microsoft.com/en-us/powershell/scripting/getting-started/fundamental/windows-powershell-integrated-scripting-environment--ise-)
 
 # Cloning a VM
-1. In PowerShell ISE, open the script: 
+1. In PowerShell ISE, open the script: [AzureCloneVM.ps1](https://github.com/kcigeospatial/Cloud-Tools/blob/master/Azure/VMs/AzureCloneVM.ps1)
 1. Edit the required parameters concerning subscription name, resource groups, and source and target VM names. Additional parameters are available for edit as well- modify as needed.
 
 ![azureclonevm1](https://cloud.githubusercontent.com/assets/2981722/24124999/acb27c64-0d9c-11e7-818f-7e71403a09d6.PNG)
@@ -21,7 +21,7 @@ Directions on using Powershell for Azure scripts to clone an existing VM. Also, 
 1. When the script has finished, the new VM should be running and available.  If unsuccessful, troubleshoot error messages.
 
 # Deleting a VM
-1. In PowerShell ISE, open the script: 
+1. In PowerShell ISE, open the script: [AzureDeleteResourcesFromGroupByName.ps1](https://github.com/kcigeospatial/Cloud-Tools/blob/master/Azure/VMs/AzureDeleteResourcesFromGroupByName.ps1)
 1. Edit the required parameters concerning subscription name, resource group, and source and target VM (or resource name) name. **The script will delete every item in the resource group with that name**.
 
 ![azuredeleteresources1](https://cloud.githubusercontent.com/assets/2981722/24125146/7541e7a0-0d9d-11e7-8d40-bc4e8aba30ea.PNG)
