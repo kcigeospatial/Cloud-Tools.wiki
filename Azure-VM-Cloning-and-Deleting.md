@@ -7,9 +7,10 @@ Directions on using Powershell for Azure scripts to clone an existing VM. Also, 
 # Prerequisites
 1. Azure subscription, including a login with owner rights to the source and target resource groups below.
 1. Windows client OS
-1. Download and install: [Azure PowerShell](https://docs.microsoft.com/en-us/powershell/azureps-cmdlets-docs/)
-1. Download and install: [AzCopy](https://docs.microsoft.com/en-us/azure/storage/storage-use-azcopy). Scripts leveraging AzCopy (i.e. AzureCloneVM.ps1) assume the default installation location _C:\Program Files (x86)\Microsoft SDKs\Azure\AzCopy\AzCopy.exe_, so either install in the default location or edit scripts.
-1. Recommended: [Windows PowerShell Integrated Scripting Environment (ISE)](https://msdn.microsoft.com/en-us/powershell/scripting/getting-started/fundamental/windows-powershell-integrated-scripting-environment--ise-)
+1. Tools (ensure the latest versions are installed)
+   1. Download and install: [Azure PowerShell](https://docs.microsoft.com/en-us/powershell/azureps-cmdlets-docs/)
+   1. Download and install: [AzCopy](https://docs.microsoft.com/en-us/azure/storage/storage-use-azcopy). Scripts leveraging AzCopy (i.e. AzureCloneVM.ps1) assume the default installation location _C:\Program Files (x86)\Microsoft SDKs\Azure\AzCopy\AzCopy.exe_, so either install in the default location or edit scripts.
+   1. Recommended: [Windows PowerShell Integrated Scripting Environment (ISE)](https://msdn.microsoft.com/en-us/powershell/scripting/getting-started/fundamental/windows-powershell-integrated-scripting-environment--ise-)
 
 # Cloning a VM
 1. In PowerShell ISE, open the script: [AzureCloneVM.ps1](https://github.com/kcigeospatial/Cloud-Tools/blob/master/Azure/VMs/AzureCloneVM.ps1)
